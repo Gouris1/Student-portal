@@ -16,7 +16,7 @@ type Profile = {
 const defaultProfile: Profile = {
   name: "Gouri Sharma",
   email: "gourisharma98686@gmail.com",
-  phone: "+91 9817724012",
+  phone: "+91 9817724013",
   program: "Bachelor of Computer Applications",
   semester: "6th Semester",
   roll: "23BC035",
